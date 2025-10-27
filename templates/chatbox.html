@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2 class="text-center text-primary">Chat Bot</h2>
+
+    <!-- Text Form -->
+    <form method="post" id="qsForm">
+        {% csrf_token %}
+        <div class="form-group">
+            <label for="description"><h3>Ask Question:</h3></label>
+            <textarea class="form-control" id="qustion" name="qustion" rows="3"></textarea>
+ 
+        </div>
+        <br>
+        <button id="chat_btn" class="btn btn-success">Search</button>
+    </form>
+
+    <!-- Reply Message -->
+    <hr>
+    <div id="reply"></div>
+    
+</div>
+{% endblock %}
+
+
